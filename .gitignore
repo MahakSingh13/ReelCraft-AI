@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+config.py
+
+# User uploads
+user_uploads/
+
+# Generated video
+reel.mp4
+
+# Archive
+template.zip
+
+# IDE settings
+.vscode/
